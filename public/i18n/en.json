@@ -1,0 +1,14 @@
+{
+  "PERSONA1": {
+    "LOGIN": {
+      "TITLE": "Log in",
+      "USERNAME": "TMDB username",
+      "USERNAME_REQUIRED": "Username is required",
+      "PASSWORD": "Password",
+      "PASSWORD_REQUIRED": "Password is required",
+      "SUBMIT": "Log in",
+      "CANCEL": "Cancel",
+      "CLOSE": "Close"
+    }
+  }
+}

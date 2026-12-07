@@ -1,0 +1,14 @@
+{
+  "PERSONA1": {
+    "LOGIN": {
+      "TITLE": "Iniciar sesión",
+      "USERNAME": "Usuario de TMDB",
+      "USERNAME_REQUIRED": "El usuario es obligatorio",
+      "PASSWORD": "Contraseña",
+      "PASSWORD_REQUIRED": "La contraseña es obligatoria",
+      "SUBMIT": "Entrar",
+      "CANCEL": "Cancelar",
+      "CLOSE": "Cerrar"
+    }
+  }
+}
