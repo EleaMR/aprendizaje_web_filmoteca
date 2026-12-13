@@ -9,6 +9,14 @@
       "SUBMIT": "Entrar",
       "CANCEL": "Cancelar",
       "CLOSE": "Cerrar"
+    },
+    "NAV": {
+      "HOME": "Inicio",
+      "CHANGE_PERSON": "Cambiar de persona",
+      "OPTIONS": "Opciones",
+      "LANGUAGE": "Idioma",
+      "LOGOUT": "Cerrar sesión",
+      "MENU": "Abrir menú"
     }
   }
 }

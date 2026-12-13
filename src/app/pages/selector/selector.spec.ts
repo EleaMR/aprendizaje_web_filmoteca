@@ -2,6 +2,7 @@ import { provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { TestBed } from '@angular/core/testing';
 import { of } from 'rxjs';
+import { provideTranslateService } from '@ngx-translate/core';
 
 import { DataService } from '../../core/services/data.service';
 import { routes } from '../../app.routes';
@@ -13,6 +14,7 @@ describe('Selector', () => {
       imports: [Selector],
       providers: [
         provideRouter(routes),
+        provideTranslateService(),
         { provide: DataService, useValue: { get: () => of({ results: [] }) } },
       ],
     }).compileComponents();

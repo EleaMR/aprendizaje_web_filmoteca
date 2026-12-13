@@ -1,0 +1,55 @@
+<div class="modal-header">
+  <h2 class="modal-title fs-5" id="login-title">{{ 'PERSONA1.LOGIN.TITLE' | translate }}</h2>
+  <button
+    type="button"
+    class="btn-close"
+    [attr.aria-label]="'PERSONA1.LOGIN.CLOSE' | translate"
+    (click)="activeModal.dismiss()"
+  ></button>
+</div>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <div class="modal-body">
+    <div class="mb-3">
+      <label class="form-label" for="login-username">
+        {{ 'PERSONA1.LOGIN.USERNAME' | translate }}
+      </label>
+      <input
+        type="text"
+        class="form-control"
+        id="login-username"
+        formControlName="username"
+        autocomplete="username"
+        ngbAutofocus
+      />
+      @if (form.controls.username.touched && form.controls.username.invalid) {
+        <div class="text-danger small">{{ 'PERSONA1.LOGIN.USERNAME_REQUIRED' | translate }}</div>
+      }
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label" for="login-password">
+        {{ 'PERSONA1.LOGIN.PASSWORD' | translate }}
+      </label>
+      <input
+        type="password"
+        class="form-control"
+        id="login-password"
+        formControlName="password"
+        autocomplete="current-password"
+      />
+      @if (form.controls.password.touched && form.controls.password.invalid) {
+        <div class="text-danger small">{{ 'PERSONA1.LOGIN.PASSWORD_REQUIRED' | translate }}</div>
+      }
+    </div>
+  </div>
+
+  <div class="modal-footer">
+    <button type="button" class="btn btn-secondary" (click)="activeModal.dismiss()">
+      {{ 'PERSONA1.LOGIN.CANCEL' | translate }}
+    </button>
+    <button type="submit" class="btn btn-primary">
+      {{ 'PERSONA1.LOGIN.SUBMIT' | translate }}
+    </button>
+  </div>
+</form>
