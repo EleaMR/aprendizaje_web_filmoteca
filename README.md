@@ -95,7 +95,7 @@ La aplicación envía el **API Read Access Token** como token `Bearer` en las pe
 1. Inicia sesión o crea una cuenta en [TMDB](https://www.themoviedb.org/).
 2. Abre [Configuración de API](https://www.themoviedb.org/settings/api) y solicita las credenciales de API si aún no las tienes.
 3. Copia el **API Read Access Token**. No uses la API Key v3 en su lugar.
-4. En tu copia local de `src/environments/environment.development.ts`, sustituye el valor de ejemplo de `tmdbToken`:
+4. Crea el archivo `src/environments/environment.development.ts` con este contenido y sustituye el valor de ejemplo de `tmdbToken` por tu token, sin la palabra `Bearer`:
 
 ```ts
 export const environment = {
@@ -104,9 +104,26 @@ export const environment = {
 };
 ```
 
+5. Reinicia `npm start`: los archivos de entorno solo se leen al arrancar.
+
+Cada miembro usa su propio token. No lo compartas con el grupo ni lo pegues en issues, PR o capturas.
+
 El build de producción (`npm run build`) utiliza `src/environments/environment.ts`, que debe mantener `tmdbToken` sin credenciales locales. Ambos archivos están excluidos de Git: no quites la exclusión ni subas el token a un commit. Al usarse desde Angular en el navegador, el token de desarrollo puede ser visible para quienes carguen la aplicación. Para una aplicación publicada, no lo consideres un secreto; usa un backend intermediario si necesitas mantener las credenciales fuera del cliente.
 
 La [guía oficial de autenticación de aplicaciones](https://developer.themoviedb.org/docs/authentication-application) explica el uso del API Read Access Token. El [flujo para generar un session ID](https://developer.themoviedb.org/reference/authentication-how-do-i-generate-a-session-id) es distinto: requiere autorizar un request token con la cuenta de un usuario y se utiliza para operaciones asociadas a esa cuenta, no para las consultas de lectura que hace actualmente esta aplicación.
+
+### El archivo de desarrollo no está en Git
+
+`environment.development.ts` estuvo en el repositorio con el valor de ejemplo y ya no lo está. Por eso, al hacer pull del cambio que lo quita, Git borra tu copia local. Guárdala antes o vuelve a crearla como indica el paso 4.
+
+Después de pegar tu token, comprueba que Git no lo ve:
+
+```bash
+git status
+git ls-files src/environments/environment.development.ts
+```
+
+Ninguno de los dos debe mostrar el archivo. Si aparece, no hagas commit y avisa al grupo.
 
 ## Build y pruebas
 
