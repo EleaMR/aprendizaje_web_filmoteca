@@ -1,0 +1,24 @@
+{
+  "PERSONA1": {
+    "LOGIN": {
+      "TITLE": "Log in",
+      "USERNAME": "TMDB username",
+      "USERNAME_REQUIRED": "Username is required",
+      "PASSWORD": "Password",
+      "PASSWORD_REQUIRED": "Password is required",
+      "SUBMIT": "Log in",
+      "CANCEL": "Cancel",
+      "CLOSE": "Close",
+      "INVALID_CREDENTIALS": "Incorrect username or password",
+      "ERROR": "Could not log in. Please try again"
+    },
+    "NAV": {
+      "HOME": "Home",
+      "CHANGE_PERSON": "Change person",
+      "OPTIONS": "Options",
+      "LANGUAGE": "Language",
+      "LOGOUT": "Log out",
+      "MENU": "Open menu"
+    }
+  }
+}

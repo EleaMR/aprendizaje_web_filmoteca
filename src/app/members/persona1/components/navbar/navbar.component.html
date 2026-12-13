@@ -1,0 +1,92 @@
+<nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/persona1">Filmoteca</a>
+
+    <button
+      type="button"
+      class="navbar-toggler"
+      [attr.aria-label]="'PERSONA1.NAV.MENU' | translate"
+      [attr.aria-expanded]="!isMenuCollapsed()"
+      aria-controls="persona1-navbar"
+      (click)="toggleMenu()"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div
+      id="persona1-navbar"
+      class="collapse navbar-collapse"
+      [ngbCollapse]="isMenuCollapsed()"
+      (ngbCollapseChange)="isMenuCollapsed.set($event)"
+    >
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/persona1"
+            routerLinkActive="active"
+            ariaCurrentWhenActive="page"
+            [routerLinkActiveOptions]="{ exact: true }"
+            (click)="isMenuCollapsed.set(true)"
+          >
+            {{ 'PERSONA1.NAV.HOME' | translate }}
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/">{{ 'PERSONA1.NAV.CHANGE_PERSON' | translate }}</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-2">
+        <div ngbDropdown placement="bottom-end">
+          <button
+            type="button"
+            class="btn btn-outline-light btn-sm"
+            ngbDropdownToggle
+            [attr.aria-label]="'PERSONA1.NAV.OPTIONS' | translate"
+          >
+            <i class="bi bi-gear" aria-hidden="true"></i>
+          </button>
+
+          <div ngbDropdownMenu>
+            <h6 class="dropdown-header">{{ 'PERSONA1.NAV.LANGUAGE' | translate }}</h6>
+            @for (language of languages; track language.code) {
+              <button
+                type="button"
+                ngbDropdownItem
+                [class.active]="currentLang() === language.code"
+                [attr.aria-current]="currentLang() === language.code"
+                (click)="changeLanguage(language.code)"
+              >
+                {{ language.label }}
+              </button>
+            }
+          </div>
+        </div>
+
+        @if (account(); as user) {
+          <span class="navbar-text small">{{ user.username }}</span>
+          <button
+            type="button"
+            class="btn btn-outline-light btn-sm"
+            [attr.aria-label]="'PERSONA1.NAV.LOGOUT' | translate"
+            [title]="'PERSONA1.NAV.LOGOUT' | translate"
+            (click)="logout()"
+          >
+            <i class="bi bi-box-arrow-right" aria-hidden="true"></i>
+          </button>
+        } @else {
+          <button
+            type="button"
+            class="btn btn-outline-light btn-sm"
+            [attr.aria-label]="'PERSONA1.LOGIN.TITLE' | translate"
+            [title]="'PERSONA1.LOGIN.TITLE' | translate"
+            (click)="openLogin()"
+          >
+            <i class="bi bi-person-circle" aria-hidden="true"></i>
+          </button>
+        }
+      </div>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,24 @@
+{
+  "PERSONA1": {
+    "LOGIN": {
+      "TITLE": "Iniciar sesión",
+      "USERNAME": "Usuario de TMDB",
+      "USERNAME_REQUIRED": "El usuario es obligatorio",
+      "PASSWORD": "Contraseña",
+      "PASSWORD_REQUIRED": "La contraseña es obligatoria",
+      "SUBMIT": "Entrar",
+      "CANCEL": "Cancelar",
+      "CLOSE": "Cerrar",
+      "INVALID_CREDENTIALS": "Usuario o contraseña incorrectos",
+      "ERROR": "No se ha podido iniciar sesión. Inténtalo de nuevo"
+    },
+    "NAV": {
+      "HOME": "Inicio",
+      "CHANGE_PERSON": "Cambiar de persona",
+      "OPTIONS": "Opciones",
+      "LANGUAGE": "Idioma",
+      "LOGOUT": "Cerrar sesión",
+      "MENU": "Abrir menú"
+    }
+  }
+}
