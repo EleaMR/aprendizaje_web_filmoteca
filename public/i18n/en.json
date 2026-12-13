@@ -8,7 +8,9 @@
       "PASSWORD_REQUIRED": "Password is required",
       "SUBMIT": "Log in",
       "CANCEL": "Cancel",
-      "CLOSE": "Close"
+      "CLOSE": "Close",
+      "INVALID_CREDENTIALS": "Incorrect username or password",
+      "ERROR": "Could not log in. Please try again"
     },
     "NAV": {
       "HOME": "Home",

@@ -8,7 +8,9 @@
       "PASSWORD_REQUIRED": "La contraseña es obligatoria",
       "SUBMIT": "Entrar",
       "CANCEL": "Cancelar",
-      "CLOSE": "Cerrar"
+      "CLOSE": "Cerrar",
+      "INVALID_CREDENTIALS": "Usuario o contraseña incorrectos",
+      "ERROR": "No se ha podido iniciar sesión. Inténtalo de nuevo"
     },
     "NAV": {
       "HOME": "Inicio",
