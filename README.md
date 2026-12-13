@@ -1,6 +1,34 @@
 # Filmoteca
 
-Aplicación Angular para organizar el trabajo por persona. La pantalla inicial permite elegir un perfil y abrir su página Home.
+Proyecto en grupo para practicar y refrescar desarrollo frontend con Angular. Es una filmoteca conectada a la API gratuita de [TMDB](https://www.themoviedb.org/): permite consultar películas e iniciar sesión con una cuenta de TMDB.
+
+Cada miembro tiene su propia sección dentro de la app y desarrolla en ella las mismas funcionalidades, pero con su propio diseño y su propia forma de resolverlas. Así cada uno practica a su ritmo y podemos comparar soluciones. La pantalla inicial permite elegir la sección de cada persona.
+
+## Tareas
+
+Estas son las funcionalidades que cada uno hace en su sección. Las marcadas como opcionales puede hacerlas quien quiera; el resto son para todos. Marca las tuyas cuando las termines.
+
+| Tarea | Persona L | Persona A | Persona M | Persona D |
+| --- | :---: | :---: | :---: | :---: |
+| Cabecera con menú de opciones | ✅ | | | |
+| Cambio de idioma (español e inglés) | ✅ | | | |
+| Iniciar y cerrar sesión con una cuenta de TMDB *(opcional)* | | | | |
+| Mantener la sesión al recargar la página *(opcional)* | | | | |
+| Listado de películas populares | | | | |
+| Ficha de una película: datos, reparto y tráiler | | | | |
+| Búsqueda de películas | | | | |
+| Favoritos | | | | |
+
+**Si quieres añadir algo que no está en la lista, avisa al resto antes de empezar** y añádelo a la tabla. Así todos tenemos las mismas tareas y nadie se queda sin hacerla.
+
+Avisad también antes de tocar algo compartido, porque afecta a todas las secciones:
+
+- Dependencias nuevas (`package.json`).
+- Configuración: `angular.json`, `app.config.ts` y `app.routes.ts`.
+- Lo que está en `src/app/core/`.
+- Los ficheros de traducción de `public/i18n/`. Cada persona usa su propio bloque de claves (`PERSONA1`, `PERSONA2`...) para no pisarse.
+
+Nadie importa código de la carpeta de otro miembro. Si algo os sirve a varios, se habla y se mueve a una carpeta compartida.
 
 ## Requisitos
 
